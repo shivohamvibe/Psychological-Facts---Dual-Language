@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psychological Facts - Dual Language</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+        }
+        header {
+            background-color: #1e272e;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        /* Main Container: Two Columns */
+        .main-container {
+            display: flex;
+            max-width: 1200px;
+            margin: 20px auto;
+            gap: 20px;
+            padding: 10px;
+        }
+        /* Style for both side boxes */
+        .column {
+            flex: 1; /* Both sides take equal space */
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            min-height: 80vh;
+        }
+        h2 {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            color: #2c3e50;
+        }
+        /* Styling the facts inside the columns */
+        .fact-item {
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-size: 1.1rem;
+            color: #4b6584;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        /* Mobile Responsive: Stacks columns on top of each other */
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Psychology Facts | मनोविज्ञान के तथ्य</h1>
+    </header>
+
+    <div class="main-container">
+        
+        <div class="column">
+            <h2>English Facts</h2>
+            <div class="fact-item">1. The type of music you listen to affects your perception.</div>
+            <div class="fact-item">2. It takes about 66 days to form a new habit.</div>
+            <div class="fact-item">3. Writing your goals helps you achieve them faster.</div>
+            <div class="fact-item">4. People judge you within 7 seconds of meeting.</div>
+            <div class="fact-item">5. Being with happy people makes you happier.</div>
+        </div>
+
+        <div class="column">
+            <h2>हिंदी तथ्य</h2>
+            <div class="fact-item">1. आप जिस तरह का संगीत सुनते हैं, वह आपकी सोच को प्रभावित करता है।</div>
+            <div class="fact-item">2. किसी नई आदत को अपनाने में लगभग 66 दिन लगते हैं।</div>
+            <div class="fact-item">3. अपने लक्ष्यों को लिखने से उन्हें पूरा करना आसान हो जाता है।</div>
+            <div class="fact-item">4. लोग आपसे मिलने के 7 सेकंड के भीतर आपकी राय बना लेते हैं।</div>
+            <div class="fact-item">5. खुशमिजाज लोगों के साथ रहने से आप भी खुश रहते हैं।</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
